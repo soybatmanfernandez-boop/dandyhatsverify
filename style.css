@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  background: url('bg-pattern.png') center/cover repeat;
+  color: white;
+  font-family: 'Impact', sans-serif;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.logo {
+  width: 100px;
+  animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.title {
+  font-size: 3em;
+  margin: 15px 0;
+}
+
+.hat {
+  width: 280px;
+  margin: 20px 0;
+}
+
+.auth {
+  font-size: 1.4em;
+}
+
+.count {
+  font-size: 1.8em;
+  font-weight: bold;
+}
